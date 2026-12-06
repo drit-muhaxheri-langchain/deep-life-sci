@@ -13,7 +13,7 @@ An open-source [Deep Agent](https://docs.langchain.com/oss/python/deepagents/ove
 
 </div>
 
-## Capabilities
+## Capabilities.
 
 * **Literature question-answering** - scan hundreds of papers and trial records at once to perform deep literature searches
 
